@@ -1,0 +1,20 @@
+{
+  "db": {
+    "server": "127.0.0.1\\SQLEXPRESS",
+    "port": 1433,
+    "database": "test_ERP_2026-3",
+    "user": "sa",
+    "password": "Zbyszko#12345#",
+    "options": {
+      "// encrypt": "Dla starszych serwerow / self-signed czesto trzeba encrypt=false LUB trustServerCertificate=true. Zweryfikuj w dokumentacji pakietu mssql dla swojej wersji.",
+      "encrypt": false,
+      "trustServerCertificate": true
+    }
+  },
+  "// schema": "Prefiks schematu tabel. Wg dokumentacji naglowki to HM.HM.*, ale zapytania dzialaly na HM.PR / HM.XT.",
+  "schema": "HM",
+  "// rootId": "Wirtualny korzen drzewa raportow ustalony na danych (root=2400, super=2400 dla galezi najwyzszych).",
+  "rootId": 2400,
+  "// outDir": "Katalog, do ktorego eksportowane sa raporty (ten folder otwierasz w Zed).",
+  "outDir": "./test_ERP_2026-3/raporty"
+}

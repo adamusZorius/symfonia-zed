@@ -1,0 +1,16 @@
+id = "symfonia-ambasic"
+name = "Symfonia AMBasic"
+version = "0.1.0"
+schema_version = 1
+authors = ["Kacper Adamus <kacper.adamus@zorius.pl>"]
+description = "Edycja raportow AMBasic z bazy Symfonia ERP: typ pliku + synchronizacja z MS SQL przez serwer pomocniczy."
+languages = ["languages/ambasic"]
+
+[language_servers.symfonia-ls]
+name = "Symfonia Language Server"
+language = "AMBasic"
+languages = []
+
+[grammars.ambasic]
+repository = "https://github.com/adamusZorius/tree-sitter-ambasic"
+commit = "49b5501ad2a37c8baac911b8fc3fe96c023dd3d7"
